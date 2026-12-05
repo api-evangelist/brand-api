@@ -8,6 +8,9 @@ artifacts:
   a2a/brand-api-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/brand-api-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   ai-catalog/brand-api-ai-catalog.json:
     method: unknown
     evidence: no authorship recorded
@@ -22,6 +25,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/brand-api-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/brand-api-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/brand-api-capability-edges.yml:
     method: unknown
@@ -83,13 +89,16 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/brand-api-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -161,12 +170,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/brand-api-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/brand-api-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/brand-api-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/brand-api-mcp.yml:
     method: searched
     evidence: declared in the artifact
@@ -191,9 +209,24 @@ artifacts:
   openapi/brand-api-viewer-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/brand-api-agents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/brand-api-brandfetch-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/brand-api-brands-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/brand-api-context-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/brand-api-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/brand-api-viewer-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/brand-api-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -206,6 +239,9 @@ artifacts:
   plans/brand-api-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  price-history/brand-api-price-history.yml:
+    method: derived
+    evidence: declared in the artifact
   rate-limits/brand-api-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
